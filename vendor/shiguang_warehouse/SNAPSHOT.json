@@ -1,9 +1,9 @@
 {
   "source": "https://github.com/XingHeYuZhuan/shiguang_warehouse",
-  "revision": "a7d7dde8b8e853bae00b8488eabd5a56fe89a86e",
-  "schoolCount": 288,
-  "adapterScriptCount": 307,
-  "adapterManifestCount": 288,
-  "generatedAt": "2026-12-05T12:14:26.745Z",
+  "revision": "43c6fa27551e919929f577eb227120fe1d691367",
+  "schoolCount": 289,
+  "adapterScriptCount": 308,
+  "adapterManifestCount": 289,
+  "generatedAt": "2026-12-06T12:11:40.187Z",
   "bootstrap": false
 }
